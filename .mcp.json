@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "marqetir": {
+      "type": "http",
+      "url": "https://app.marqetir.com/mcp"
+    }
+  }
+}
