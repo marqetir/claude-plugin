@@ -1,14 +1,15 @@
 {
   "name": "marqetir",
   "displayName": "Marqetir",
-  "version": "1.1.0",
-  "description": "Draft marketplace listings, check stock and get orders ready to ship in your Marqetir account. You publish, ship and cancel in Marqetir yourself.",
+  "version": "1.2.0",
+  "description": "Draft listings, check stock and get orders ready to ship in Marqetir. Some listing content is written by another AI model, not Claude: Marqetir's own AI, run by Google (Gemini) and DeepSeek.",
   "author": {
     "name": "Marqetir",
     "email": "info@marqetir.com",
     "url": "https://marqetir.com"
   },
   "homepage": "https://app.marqetir.com/docs/mcp",
+  "privacyPolicyUrl": "https://marqetir.com/privacy-policy#ai-assistants",
   "license": "MIT",
   "keywords": ["marqetir", "ecommerce", "marketplaces", "listings", "orders", "inventory"]
 }
